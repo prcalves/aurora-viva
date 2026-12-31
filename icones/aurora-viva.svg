@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1030"/>
+      <stop offset="1" stop-color="#1d3a5f"/>
+    </linearGradient>
+    <linearGradient id="aurora" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9b4dff" stop-opacity="0"/>
+      <stop offset="0.450" stop-color="#3fb8c9" stop-opacity="0.700"/>
+      <stop offset="1" stop-color="#3dff8f"/>
+    </linearGradient>
+    <clipPath id="moldura"><rect x="8" y="8" width="112" height="112" rx="26"/></clipPath>
+  </defs>
+  <g clip-path="url(#moldura)">
+    <rect x="8" y="8" width="112" height="112" fill="url(#ceu)"/>
+    <circle cx="30" cy="28" r="1.600" fill="#ffffff"/>
+    <circle cx="98" cy="24" r="2" fill="#ffffff"/>
+    <circle cx="66" cy="20" r="1.300" fill="#ffffff"/>
+    <path d="M8 30C30 12 44 48 66 34S104 16 120 32V62C102 48 88 74 66 68S28 50 8 70Z" fill="url(#aurora)"/>
+    <path d="M8 96 34 66 50 82 76 54 120 98V120H8Z" fill="#0a1424"/>
+    <path d="M8 104H120V120H8Z" fill="#2f8f86" fill-opacity="0.550"/>
+  </g>
+</svg>
