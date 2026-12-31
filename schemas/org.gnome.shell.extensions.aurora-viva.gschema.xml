@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.aurora-viva" path="/org/gnome/shell/extensions/aurora-viva/">
+    <key name="cena" type="s">
+      <choices><choice value="alternar"/><choice value="aurora"/><choice value="via-lactea"/><choice value="nevasca"/><choice value="amanhecer"/><choice value="tempestade"/></choices>
+      <default>'alternar'</default><summary>Cena</summary>
+    </key>
+    <key name="minutos" type="i"><range min="1" max="120"/><default>10</default><summary>Minutos por cena ao alternar</summary></key>
+    <key name="fundo" type="s">
+      <choices><choice value="fotos"/><choice value="paisagem"/><choice value="ambos"/></choices>
+      <default>'paisagem'</default><summary>Fundo: imagens do usuário, paisagem ou os dois</summary>
+    </key>
+    <key name="pasta" type="s"><default>''</default><summary>Pasta das imagens</summary></key>
+    <key name="imagem" type="s"><default>''</default><summary>Nome da imagem; vazio usa todas</summary></key>
+    <key name="minutos-foto" type="i"><range min="1" max="120"/><default>5</default><summary>Minutos por imagem</summary></key>
+    <key name="cores" type="s">
+      <choices><choice value="classica"/><choice value="violeta"/><choice value="gelo"/><choice value="rubra"/><choice value="brasa"/></choices>
+      <default>'classica'</default><summary>Cores da aurora</summary>
+    </key>
+    <key name="intensidade" type="d"><range min="0.2" max="2.0"/><default>1.0</default><summary>Intensidade da aurora</summary></key>
+    <key name="velocidade" type="d"><range min="0.2" max="3.0"/><default>1.0</default><summary>Velocidade do movimento</summary></key>
+    <key name="nevoa" type="d"><range min="0.0" max="2.0"/><default>1.0</default><summary>Névoa sobre o lago</summary></key>
+    <key name="meteoros" type="b"><default>true</default><summary>Estrelas cadentes</summary></key>
+    <key name="relampagos" type="b"><default>true</default><summary>Relâmpagos na tempestade</summary></key>
+    <key name="quadros" type="i"><range min="10" max="60"/><default>24</default><summary>Quadros por segundo</summary></key>
+    <key name="qualidade" type="s">
+      <choices><choice value="leve"/><choice value="alta"/></choices>
+      <default>'alta'</default><summary>Resolução interna</summary>
+    </key>
+    <key name="bateria" type="s">
+      <choices><choice value="normal"/><choice value="reduzir"/><choice value="pausar"/></choices>
+      <default>'reduzir'</default><summary>Na bateria</summary>
+    </key>
+    <key name="bateria-limite" type="i"><range min="0" max="100"/><default>20</default><summary>Na bateria, pausar com esta carga ou menos; 0 desliga</summary></key>
+    <key name="jogos" type="s">
+      <choices><choice value="normal"/><choice value="reduzir"/><choice value="pausar"/></choices>
+      <default>'pausar'</default><summary>Em jogos e em tela cheia</summary>
+    </key>
+    <key name="foto-aurora" type="b"><default>false</default><summary>Aurora atrás das pessoas</summary></key>
+    <key name="foto-chamas" type="b"><default>true</default><summary>Luz que corre pelas linhas</summary></key>
+    <key name="foto-ondas" type="b"><default>true</default><summary>Linhas ondulando de leve</summary></key>
+    <key name="foto-estrelas" type="b"><default>false</default><summary>Estrelas</summary></key>
+    <key name="foto-brasas" type="b"><default>false</default><summary>Brasas</summary></key>
+    <key name="foto-neve" type="b"><default>false</default><summary>Neve</summary></key>
+    <key name="foto-meteoros" type="b"><default>false</default><summary>Estrelas cadentes</summary></key>
+    <key name="foto-chamas-forca" type="d"><range min="0.2" max="3.0"/><default>1.3</default><summary>Força das chamas</summary></key>
+    <key name="foto-chamas-velocidade" type="d"><range min="0.2" max="4.0"/><default>1.0</default><summary>Velocidade das chamas</summary></key>
+  </schema>
+</schemalist>
