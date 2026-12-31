@@ -1,0 +1,11 @@
+{
+  "uuid": "aurora-viva@prcalves.github.io",
+  "name": "Aurora viva",
+  "description": "Animated wallpaper: northern lights, Milky Way, snowfall, sunrise and thunderstorm over a lake between mountains. It can also animate your own images with glowing lines, stars, embers, snow, waves and shooting stars.\n\n* The animation stops when windows cover the wallpaper, and can slow down or pause on battery, in games and in full screen.\n* Your wallpaper setting and your image files are never changed.\n* The interface is in Brazilian Portuguese.\n* The code was written by an AI assistant (Claude), at the author's request.",
+  "shell-version": [
+    "51"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.aurora-viva",
+  "version-name": "1.6",
+  "url": "https://github.com/prcalves/aurora-viva"
+}
